@@ -1,0 +1,96 @@
+{
+  "title": "Sophia Berka | Psychologist",
+
+  "hero": {
+    "subtitle": "Sophia Berka — Psychologist | CRP 12/27618",
+    "quote": "“The path is made by walking”",
+    "btn": "Schedule an Appointment"
+  },
+
+  "about": {
+    "tag": "About Me",
+    "title": "Take a seat, make yourself comfortable — you're at home here",
+    "text1": "I'm Sophia, a psychologist graduated from the Federal University of Santa Catarina and a Gestalt Therapist.\nBut beyond that, I'm human too. I'm curious, reflective, restless, and attentive. I love traveling and going to the movies. I enjoy trying new things and spending time with my friends. As a native of Florianópolis, the sea feels like home to me. I'm happy and sometimes sad; I'm brave, but I also feel afraid; I'm human.",
+    "text2": ""
+  },
+
+  "approach": {
+    "tag": "My Approach",
+    "title": "Have you ever noticed how you relate to the world around you?",
+    "description": "In Gestalt therapy, the goal is to create a safe space where you can explore new ways of being, deepen your awareness of yourself, and understand how present experiences affect you. Gestalt therapy is based on the idea that understanding the 'why' behind things is not always enough — we also need to experience, feel, and explore new possibilities.\nI believe we grow through our relationships with others and with the world. By becoming more aware of our own experience, we can better recognize our needs, expand our freedom of choice, and live more authentically."
+  },
+
+  "card": {
+    "title1": "Connection",
+    "text1": "Every encounter transforms a part of who we are",
+    "title2": "Presence",
+    "text2": "Being where life happens: here and now",
+    "title3": "Care",
+    "text3": "Creating an inner space where you can welcome yourself and allow yourself to be cared for.",
+    "title4": "Self-Awareness",
+    "text4": "Getting to know yourself and opening the way to live with greater freedom and meaning."
+  },
+
+  "schedule": {
+    "tag": "Schedule Your Appointment",
+    "title": "Amid so many demands and urgencies, where do you fit in?",
+    "description": "Between responsibilities, expectations, and constant demands, we sometimes forget to listen to ourselves.\nTherapy can be a pause. A space to look more closely at what you feel, think, desire, and experience. A place where your experiences are welcomed and explored with curiosity, respect, and presence.\nSessions can take place online or in person, depending on what works best for you. Online sessions allow you to attend from your own space with comfort and flexibility, without compromising the quality of the therapeutic experience.",
+    "location1": "Coqueiros Office",
+    "card1": "Pensare Clinic",
+    "address1": "94 Almirante Tamandaré Ave.\nCoqueiros, Florianópolis - SC",
+    "location2": "Trindade Office",
+    "card2": "Trindade Shopping Center",
+    "address2": "2123 Lauro Linhares St.\nTrindade, Florianópolis - SC",
+    "location3": "Online Sessions",
+    "card3": "From Anywhere",
+    "address3": "Sessions available in\nPortuguese, Spanish, and English"
+  },
+
+  "online": {
+    "button": "Book an Appointment"
+  },
+
+  "faq": {
+    "tag": "Frequently Asked Questions",
+    "title": "Some questions that may come up along the way.",
+    "description": "I've gathered some information to make this first contact feel easier, more welcoming, and more comfortable.",
+    "question1": "Do I need to be going through a crisis to start therapy?",
+    "answer1": "No. While many people seek therapy during difficult times, it can also be a space for self-discovery, personal growth, strengthening relationships, and building a life that aligns more closely with your values. You don't need to wait until things become overwhelming to seek support.",
+    "question2": "How does therapy work?",
+    "answer2": "Therapy is a space for listening, reflection, and dialogue. Throughout our sessions, we work together to better understand the issues that are part of your experience, increasing awareness of your feelings, thoughts, relationships, and ways of being in the world. Every therapeutic process is unique and respects each person's pace, needs, and goals.",
+    "question3": "How long does it take to see results from therapy?",
+    "answer3": "The results of therapy vary from person to person. Some benefits may be noticeable within the first few sessions, while more complex issues often require a longer process. Therapy respects each individual's timing, personal history, goals, and what they hope to build through the process. More than finding immediate answers, therapy is a journey of understanding, transformation, and self-care.",
+    "question4": "How long is a therapy session?",
+    "answer4": "Sessions last approximately 50 minutes and usually take place once a week.",
+    "question5": "What age groups do you work with?",
+    "answer5": "I work with adolescents, adults, and older adults. If you have questions about a specific situation, feel free to get in touch so we can discuss your needs."
+  },
+
+  "testimonials": {
+    "tag": "Testimonials",
+    "title": "What people say about their therapeutic journey.",
+    "name1": "Thais Lima",
+    "name2": "Valentina De Luca",
+    "name3": "Eduardo Pereira",
+    "name4": "Nicolas Frohlich",
+    "name5": "Sara Ludwig",
+    "name6": "João Ribas",
+    "name7": "Virginia Cecconi",
+    "name8": "André Medina",
+    "text1": "Sophia is an outstanding professional. Attentive, welcoming, detail-oriented, and highly knowledgeable. I recommend her to everyone!",
+    "text2": "Excellent professional! Very attentive and caring — I felt welcomed from the very first session. Highly recommended.",
+    "text3": "An incredibly welcoming experience. It's clear that she truly loves what she does, and it shows in the way she works. Highly recommended!",
+    "text4": "Excellent professional, always attentive and supportive. From the very first session, I felt comfortable talking about my difficulties.",
+    "text5": "A sensitive and caring professional who takes into account the many factors that influence mental health. Creative, thoughtful, and always willing to help.",
+    "text6": "Sophia has worked with us as a psychologist in internal organizational projects and recruitment processes. She is attentive, empathetic, and highly responsible.",
+    "text7": "An amazing professional. I recommend her to anyone looking for compassionate, attentive, and genuinely human-centered care.",
+    "text8": "Excellent professional! Very communicative, insightful, empathetic, and kind. I highly recommend her.",
+    "footer": "See more reviews on Google"
+  },
+
+  "closing": {
+    "subtitle": "Sophia Berka — Psychologist | CRP 12/27618",
+    "title": "Still have questions?",
+    "button": "Get in Touch"
+  }
+}

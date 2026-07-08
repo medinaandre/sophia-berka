@@ -1,0 +1,96 @@
+{
+    "title": "Sophia Berka | Psicóloga",
+
+    "hero":{
+    "subtitle": "Sophia Berka — Psicóloga | CRP 12/27618",
+    "quote": "“O caminho se faz ao caminhar”",
+    "btn": "Agendar"
+    },
+
+    "about": {
+    "tag": "Sobre mim",
+    "title": "Senta, se acomoda, à vontade, tá em casa",
+    "text1": "Eu sou a Sophia, psicóloga formada pela Universidade Federal de Santa Catarina, e sou Gestalt-Terapeuta. \nMas, além disso, sou gente também. Sou curiosa, questionadora, inquieta e atenta. Amo viajar e ir ao cinema. Gosto de experimentar coisas novas e estar com meus amigos. Como manezinha da ilha (nascida em Florianópolis), o mar é meu lar. Sou feliz e, às vezes, triste; sou corajosa, mas também tenho medo; sou humana.",
+    "text2": ""
+    },
+
+    "approach": {
+    "tag": "Minha abordagem",
+    "title": "Você presta atenção em como se relaciona com o mundo?",
+    "description": "Falando da Gestalt-terapia, o objetivo é construir um espaço seguro onde você possa experimentar novas formas de ser, ampliar a percepção sobre si mesmo e compreender como as situações te afetam no presente. A Gestalt parte da ideia de que entender o “porquê” das coisas nem sempre é suficiente: é preciso também vivenciar, sentir e experimentar novas possibilidades.\nAcredito que nos desenvolvemos na relação com o outro e com o mundo. Ao tomar consciência da própria experiência, conseguimos reconhecer melhor nossas necessidades, ampliar nossas possibilidades de escolha e viver de forma mais autêntica."
+    },
+
+    "card": {
+    "title1": "Contato",
+    "text1": "Todo encontro transforma um pouco aquilo que somos",
+    "title2": "Presença",
+    "text2": "Estar onde a vida acontece: aqui, agora",
+    "title3": "Cuidado",
+    "text3": "Cultivar um espaço interno onde seja possivel acolher a si mesmo e permitir-se ser cuidado.",
+    "title4": "Autoconhecimento",
+    "text4": "Conhecer a si mesmo e abrir caminho para viver com mais liberdade e sentido."
+    },
+
+    "schedule": {
+    "tag": "Agende sua consulta",
+    "title": "Em meio à tantas urgências, onde você ficou?",
+    "description": "Entre tantos compromissos, cobranças e urgências, às vezes esquecemos de escutar a nós mesmos.\nA terapia pode ser uma pausa. Um espaço para olhar com mais atenção para aquilo que você sente, pensa, deseja e vive. Um lugar onde suas experiências são acolhidas e exploradas com curiosidade, respeito e presença.\nOs atendimentos podem acontecer online ou presencialmente, de acordo com o que faz mais sentido para você. No formato online, você pode realizar a sessão do seu próprio espaço, com conforto e flexibilidade, sem abrir mão da qualidade do encontro terapêutico.",
+    "location1": "Unidade Coqueiros",
+    "card1": "Clínica Pensare",
+    "address1": "Av. Alm. Tamandaré, 94\nCoqueiros, Florianópolis - SC",
+    "location2": "Unidade Trindade",
+    "card2": "Shopping Trindade",
+    "address2": "R. Lauro Linhares, 2123\nTrindade, Florianópolis - SC",
+    "location3": "Atendimento Online",
+    "card3": "De qualquer lugar",
+    "address3": "Atendimentos em\nPortuguês, Espanhol e Inglês"
+    },
+
+    "online": {
+    "button": "Agendar consulta"
+    },
+
+    "faq": {
+    "tag": "Perguntas frequentes",
+    "title": "Algumas dúvidas que podem surgir no caminho.",
+    "description": "Reuni algumas informações para tornar esse primeiro contato mais leve, acolhedor e tranquilo.",
+    "question1": "Preciso estar passando por uma crise para fazer terapia?",
+    "answer1": "Não. Muitas pessoas procuram terapia em momentos de sofrimento, mas ela também pode ser um espaço de autoconhecimento, desenvolvimento pessoal, fortalecimento de relações e construção de uma vida mais alinhada aos próprios valores. Você não precisa esperar que as coisas fiquem insustentáveis para buscar ajuda.",
+    "question2": "Como funciona a terapia?",
+    "answer2": "A terapia é um espaço de scuta, reflexão e diálogo. Ao longo dos encontros, trabalhamos juntos para compreender questões que fazem parte da sua experiência, ampliando a consciência sobre sentimentos, pensamentos, relações e formas de estar no mundo. Cada processo é único e respeita o ritmo, as necessidades e os objetivos de cada pessoa.",
+    "question3": "Em quanto tempo a terapia traz resultados?",
+    "answer3": "Os resultados da terapia variam de pessoa para pessoa. Alguns benefícios podem ser percebidos já nos primeiros encontros, enquanto questões complexas costumasm demandar um acompanhamento mais longo. O processo terapêutico respeita o tempo de cada indivíduo, sua história, seus objetivos e o que deseja construir a partir da terapia. Mais do que alcançar respostas imediatas, trata-se de um caminho de compreensão, transformação e cuidado consigo mesmo.",
+    "question4": "Quanto tempo dura uma sessão?",
+    "answer4": "As sessões têm duração de aproximadamente 50 minutos e acontecem, em geral, uma vez por semana.",
+    "question5": "Qual faixa etária você atende?",
+    "answer5": "Atendo adolescentes, adultos e idosos. Caso tenha dúvidas sobre um atendimento específico, entre em contato para que possamos conversar sobre sua necessidade."
+    },
+
+    "testimonials": {
+    "tag": "Avaliações",
+    "title": "O que dizem sobre o processo terapêutico.",
+    "name1": "Thais Lima",
+    "name2": "Valentina De Luca",
+    "name3": "Eduardo Pereira",
+    "name4": "Nicolas Frohlich",
+    "name5": "Sara Ludwig",
+    "name6": "João Ribas",
+    "name7": "Virginia Cecconi",
+    "name8": "André Medina",
+    "text1": "Sophia é uma profissional excelente. Atenciosa, acolhedora, detalhista e tem muito domínio na área. Recomendo pra todos!",
+    "text2": "Excelente profissional! Muito atenciosa, me senti acolhida desde a primeira sessão. Recomendo muito.",
+    "text3": "Acolhimento absoluto. É evidente que ama o que faz, e isso transparece na forma como atua. Recomendadíssima!",
+    "text4": "Excelente profissional, sempre atenciosa e acolhedora. Desde o primeiro atendimento, me senti à vontade para falar sobre minhas dificuldades.",
+    "text5": "Profissional sensível, muito acolhedora e que considera vários aspectos que influenciam a saúde mental. Criativa e bem solícita",
+    "text6": "A Sophia já nos atendeu como psicóloga em projetos institucionais internos e processos seletivos. É atenciosa, empática e muito responsável.",
+    "text7": "Profissional incrível, recomendo pra todo mundo que busca atendimento humano, atento e acolhedor!",
+    "text8": "Profissional excelente! Muito comunicativa e certeira nas colocações, além de muito empática e querida. Recomendo demais",
+    "footer": "Ver mais avaliações no Google"
+    },
+
+    "closing": {
+    "subtitle": "Sophia Berka — Psicóloga | CRP 12/27618",
+    "title": "Ainda tem alguma dúvida?",
+    "button":"Entrar em contato"
+    }
+}
